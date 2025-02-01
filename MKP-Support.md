@@ -1,7 +1,7 @@
 ## Welcome to MKP Support Wiki!
 Here you can find some brief introductions and FAQs.
 
-**Table of Contents:**
+**Guides:**
 - [Prerequisites](#Prerequisites)
 - [Gluepen](#Gluepen)
 - [Mechanism](#Mechanism)
@@ -27,48 +27,8 @@ Here you can find some brief introductions and FAQs.
 - When handling the support surface, the material leaking from the nozzle usually does not fall onto the part. This is because after mounting the gel pen cartridge, the position of the pen tip is closer to the hotbed than the nozzle. However, after the job is completed they should be wiped away to another area, such as by using a sacrifice cube or a wiping component. OrcaSlicer has the functionality to define the print order within layers, so please ensure that this cube is printed before your part.
 
 ### Contributing
-
 **How to Contribute:**
-- Guidelines for contributing to the project.
-
-**Code of Conduct:**
-- Link to the code of conduct.
-
-**Pull Request Process:**
-- Steps for submitting a pull request.
+- Contact us via e-mail
 
 ### License
-
-- Information about the project's license.
-- Example:
-    ```markdown
-    This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-    ```
-
-### FAQ
-
-**Frequently Asked Questions:**
-- List common questions and answers related to the project.
-
----
-
-### Additional Sections
-
-**Architecture:**
-- Describe the overall architecture of the project.
-
-**API Documentation:**
-- Details about the project's API if applicable.
-
-**Roadmap:**
-- Future plans and features for the project.
-
-**Changelog:**
-- Record of major changes and updates in the project.
-
-**Contact:**
-- Provide contact information or ways to get support.
-
----
-
-Feel free to add, remove, or modify sections based on the specific requirements of your project. This template serves as a starting point for creating comprehensive and useful documentation for your GitHub repository.
+This is free and unencumbered software released into the public domain.  See the LICENSE.txt for details.
