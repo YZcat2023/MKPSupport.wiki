@@ -2,44 +2,26 @@
 Here you can find some brief introductions and FAQs.
 
 **Table of Contents:**
-- [Installation](#installation)
-- [Usage](#usage)
+- [Prerequisites:](#Prerequisites:)
+- [Gluepen](#Gluepen)
 - [Contributing](#contributing)
 - [License](#license)
 - [FAQ](#faq)
 
 ---
 
-### Installation
+### Prerequisites:
+- Orca Slicer 2.3.0-dev
+- One 3D printer, either with CoreXY or Cartesian structure is acceptable.
+- Sufficient time for debugging
 
-**Prerequisites:**
-- List any prerequisites needed before installing the project (e.g., software, libraries).
+### Gluepen
 
-**Steps:**
-1. **Clone the repository:**
-    ```bash
-    git clone https://github.com/username/repository.git
-    cd repository
-    ```
-2. **Install dependencies:**
-    ```bash
-    npm install
-    ```
-3. **Set up the environment:**
-    - Provide details on how to set up any required environment variables.
-
-4. **Run the application:**
-    ```bash
-    npm start
-    ```
-
-### Usage
-
-**Basic Usage:**
-- Instructions on how to use the project after installation.
+**Gluepen:**
+- The full-cartridge state weighs just under 9g. When left in the docking station without capping the pen and with the air vents unobstructed, it continues to function well for at least 24 hours. This is presumably due to a spring inside the tip of the gel pen. Even when the glue on the ballpoint dries out, the spring retracts when the tip is subjected to external force, allowing the glue to re-wet the ballpoint.
 
 **Examples:**
-- Provide code examples and screenshots to illustrate usage.
+- Provide code examples and screenshots to illustrate Gluepen.
 
 ### Contributing
 
